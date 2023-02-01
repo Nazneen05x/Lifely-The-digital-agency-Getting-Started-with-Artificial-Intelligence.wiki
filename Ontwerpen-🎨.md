@@ -17,6 +17,14 @@ Ik heb inspiratie opgezocht (opgedaan) op Pinterest.
 
 ## Schetsen ✏️
 
+Na het opdoen van inspiratie op Pinterest, ben ik begonnen met schetsen op mijn ipad. Ik ben begonnen met het schetsen van desktop versie, ik vind het fijner om eerst de desktop versie te schetsen zo heb ik dan al idee, hoe de website eruit komt te zien. Dan is het makkelijker om de mobile versie te scheten. Mobile versie heb ik ontwerpen in Figma.
+
+![image](https://user-images.githubusercontent.com/112861261/216153292-22dbac51-54ee-4b02-b09a-1756a4854177.png)
+![image](https://user-images.githubusercontent.com/112861261/216153318-12b38e12-47b4-4c65-9deb-622ff804cc29.png)
+![image](https://user-images.githubusercontent.com/112861261/216153346-d8147767-5ddf-4c39-88ba-1ca9c6b197cd.png)
+![image](https://user-images.githubusercontent.com/112861261/216153369-cf812e39-3ee3-491e-b2c3-9d47bb535882.png)
+
+
 ## Figma 🖌️🖍️
 
 Na het schetsen heb ik een mobile first versie gemaakt in Figma. Ik vind het fijner om te ontwerpen in Figma omdat ik het dan visueel voor me zie.
