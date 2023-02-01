@@ -6,7 +6,6 @@ We hebben fonts, kleuren en beeld gekregen van de opdrachtgever om de one page (
 ## Pinterest 📸
 
 Ik heb inspiratie opgezocht (opgedaan) op Pinterest.
-
-![image](https://user-images.githubusercontent.com/112861261/216145429-254a7ce1-aab1-4288-979e-f53e17dc2dd4.png)
+![image](https://user-images.githubusercontent.com/112861261/216145967-602557c7-b4f6-460e-93cb-cd74b5a63190.png)
 
 
