@@ -15,5 +15,7 @@ Ik heb inspiratie opgezocht (opgedaan) op Pinterest.
 
 ![image](https://user-images.githubusercontent.com/112861261/216146686-a4bbfc9c-5b6f-4938-a1f0-115dc182b425.png)
 
+Schetsen en Figma 
+
 
 
