@@ -32,4 +32,7 @@ Na het schetsen heb ik een mobile first versie gemaakt in Figma. Ik vind het fij
 ![image](https://user-images.githubusercontent.com/112861261/216150630-052e9e61-b2c3-499f-966c-5672a5ff4aa9.png)
 ![image](https://user-images.githubusercontent.com/112861261/216150653-80043045-3532-4aa0-8a9e-e48f83582621.png)
 
+Animatie schetsen (ontwerpen)✏️ 
+
+We moesten 8 animaties schetsen binnen zoveel tijd, ik denk 5 min. Het is mij gelukt om er 7 te schetsen. Na het schetsen moest je vertellen binnen je team wat je hebt geschets, daarna mochten ze kiezen welke je moest maken. Ook moest je de gestemd animatie helemaal beschrijven hoe je het gaat maken.
 
