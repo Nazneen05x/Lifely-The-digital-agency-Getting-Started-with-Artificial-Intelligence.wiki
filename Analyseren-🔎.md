@@ -1,5 +1,6 @@
 # Briefing 🗣️
 
+Maandag 9 januari 2023 om 14:00, ben ik samen met mijn mede studenten (teamgenoten) naar onze opdrachtgever geweest om kennis te maken met de opdrachtgever. We hebben een rondleiding en informatie gehad over de opdracht die we moeten maken voor de opdrachtgever. Lees hieronder de debriefing, wie ons opdrachtgever is!
 
 # Debriefing 📑
 
