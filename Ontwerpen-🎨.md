@@ -36,3 +36,6 @@ Na het schetsen heb ik een mobile first versie gemaakt in Figma. Ik vind het fij
 
 We moesten 8 animaties schetsen binnen zoveel tijd, ik denk 5 min. Het is mij gelukt om er 7 te schetsen. Na het schetsen moest je vertellen binnen je team wat je hebt geschets, daarna mochten ze kiezen welke je moest maken. Ook moest je de gestemd animatie helemaal beschrijven hoe je het gaat maken.
 
+![image](https://user-images.githubusercontent.com/112861261/216326209-0789aa6f-c258-443b-b8fe-f02e54603a41.png)
+![image](https://user-images.githubusercontent.com/112861261/216326233-4a385085-58c4-47a9-b29e-4fd96e45a624.png)
+
